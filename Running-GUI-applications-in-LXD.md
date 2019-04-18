@@ -16,7 +16,7 @@ git clone https://github.com/sayems/lxc.resources.git
 Navigate to ```lxc.resources``` directory and then run the following command:
 
 ```bash
-$ ansible-playbook gbuntu.yml
+$ ansible-playbook ubuntu.yml
 ```
 Now, wait for LXD container to be ready. This might take a while to complete.
 
