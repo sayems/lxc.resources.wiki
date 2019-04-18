@@ -29,7 +29,7 @@ Now, wait for LXD container to be ready. This might take a while to complete.
 #### Login to ```ubuntu``` container
 You can now login to the **```ubuntu```** container by running the following command:
 ```
-$ lxc exec Ubuntu -- sudo --user ubuntu --login 
+$ lxc exec ubuntu -- sudo --user ubuntu --login 
 ```
 
 You can run ```glxgears``` to verify graphics hardware acceleration is working. 
