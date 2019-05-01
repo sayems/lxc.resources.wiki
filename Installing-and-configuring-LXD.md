@@ -18,17 +18,7 @@ Installation
 --
 By default, LXD is already installed on **```Ubuntu 18.04```**. If not, you can install it by running the following command:
 ```
-sudo apt-get install lxd lxd-client
-```
-```
-[sudo] password for sayem: 
-Reading package lists... Done
-Building dependency tree       
-Reading state information... Done
-lxd is already the newest version (3.0.3-0ubuntu1~18.04.1).
-lxd-client is already the newest version (3.0.3-0ubuntu1~18.04.1).
-lxd-client set to manually installed.
-0 upgraded, 0 newly installed, 0 to remove and 6 not upgraded.
+sudo snap install lxd
 ```
 
 &nbsp;
